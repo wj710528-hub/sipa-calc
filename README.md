@@ -1,38 +1,31 @@
-# Sipa 投影机选型计算（PWA / GitHub Pages 版）
+# Sipa投影计算器 V3.0（中文版）
 
-本包采用更稳的离线策略：导航 **缓存优先 + 后台更新（SWR）**，并内置 `offline.html` 兜底。
+## 正式命名
 
-## 部署到 GitHub Pages
-1. GitHub 新建 **Public** 仓库（例如 `sipa-calc`）。
-2. 解压本包，提交根目录全部文件：
-   ```bash
-   git init
-   git add .
-   git commit -m "deploy"
-   git branch -M main
-   git remote add origin https://github.com/<你的账户>/sipa-calc.git
-   git push -u origin main
-   ```
-3. 打开仓库 **Settings → Pages**：
-   - Source: **Deploy from a branch**
-   - Branch: **main / root**
-   - 等几分钟得到 HTTPS 地址：`https://<你的账户>.github.io/sipa-calc/`
-4. iOS Safari 访问该地址 → 分享 → **添加到主屏幕**。首次联网打开后即可离线使用。
+**Sipa投影计算器**
 
-## 本地调试
-```bash
-python3 -m http.server 8080
-```
-或使用 VS Code Live Server / nginx / Caddy（可配 HTTPS）。
+副标题：
 
-## 更新发布
-- 替换文件推送到 main；浏览器会后台更新缓存。
-- 如需强制刷新，将 `sw.js` 中 `CACHE` 名改为新版本号。
+**投射比 · 投射距离 · 画面尺寸 · 屏幕照度**
 
-## 文件清单
-- `index.html`：主页面
-- `manifest.json`：PWA 清单
-- `sw.js`：Service Worker（v2-offline）
-- `offline.html`：离线兜底页
-- `icon-192.png`, `icon-512.png`：图标
-- `.nojekyll`：禁用 Pages 的 Jekyll 处理
+## 产品定位
+
+这是一个通用投影参数计算工具，适用于Sipa及其他品牌投影机用户。
+
+- 默认支持画面宽度输入
+- lux作为理论平均屏幕照度主指标
+- nit / fL作为辅助参考
+- 支持投射比、投射距离和画面尺寸快速计算
+- 支持手机主屏幕安装和离线使用
+
+## 品牌说明
+
+适用于各品牌投影工程参数快速估算。
+
+**Powered by Sipa**
+
+## 部署目标
+
+仓库：`wj710528-hub/sipa-calc`
+
+网址：`https://wj710528-hub.github.io/sipa-calc/`
