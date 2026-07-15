@@ -1,8 +1,12 @@
 {
-  "name": "Sipa投影机选型计算",
+  "name": "Sipa投影计算器",
   "short_name": "Sipa计算器",
+  "description": "投射比、投射距离、画面尺寸及屏幕照度快速计算，适用于各品牌投影机。",
+  "lang": "zh-CN",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
+  "orientation": "any",
   "background_color": "#ffffff",
   "theme_color": "#d62828",
   "icons": [
